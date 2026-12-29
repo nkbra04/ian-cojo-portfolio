@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<title>Ian Cojo — I build questionable things</title>
+<meta name="description" content="Ian Alejandro Cojo Merchán: mechanical engineering student at UNAL in Bogotá, 3D printing, inventions and video games brought to real life. Meet Bobby, my robot arm.">
+<meta property="og:title" content="Ian Cojo — I build questionable things">
+<meta property="og:description" content="Inventions, 3D printing and video game stuff, built for real. Meet Bobby, my robot arm.">
+<meta property="og:image" content="assets/img/egg-stabilizer.webp">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<div style="min-height: 100vh; background: #f4f4f2; color: #0a0a0a; font-family: 'Geist Mono', ui-monospace, monospace; display: flex; flex-direction: column; align-items: center">
+  <div style="width: 100%; max-width: 1200px; flex: 1; display: flex; flex-direction: column; box-sizing: border-box; border-left: 1px solid #dcdcd8; border-right: 1px solid #dcdcd8">
+
+    <header style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 22px 32px; border-bottom: 1px solid #dcdcd8">
+      <a href="index.html" style="text-decoration: none; font-weight: 600; font-size: 19px; letter-spacing: 0.06em; color: #0a0a0a">IAN COJO</a>
+      <nav style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap; font-size: 13px">
+        <a class="lk" href="projects.html" style="text-decoration: none; color: #5a5a5a">Experiments</a>
+        <a class="lk" href="projects.html#about" style="text-decoration: none; color: #5a5a5a">About</a>
+        <a class="lk" href="https://www.youtube.com/@Cojarras" style="text-decoration: none; color: #5a5a5a">YouTube</a>
+        <a class="btn btn-dark" href="projects.html#contact" style="background: #0a0a0a; color: #ffffff; padding: 13px 18px; text-decoration: none; font-weight: 500; font-size: 13px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Say hi</a>
+      </nav>
+    </header>
+
+    <section style="padding: 60px 32px 0; text-align: center">
+      <h1 class="rise" style="margin: 0 auto; max-width: 1000px; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(54px, 8vw, 112px); line-height: 0.92; letter-spacing: -0.025em">I build <em style="font-style: italic">questionable</em> things.</h1>
+      <p class="rise d1" style="margin: 26px auto 0; max-width: 640px; font-size: 15px; line-height: 1.65; color: #555555">Hey, I'm Ian! Mechanical engineering student in Bogotá, 3D printer addict, and the guy who keeps dragging video game stuff into real life. Say hi to Bobby down there. Move your mouse, he's watching.</p>
+      <div class="rise d2" style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 34px">
+        <a class="btn btn-dark" href="projects.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; background: #0a0a0a; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 500">See the experiments
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 7h12M8 2l5 5-5 5"></path></svg>
+        </a>
+        <a class="btn btn-line" href="https://www.youtube.com/@Cojarras" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #0a0a0a; color: #0a0a0a; text-decoration: none; font-size: 14px; font-weight: 500; box-sizing: border-box">Watch on YouTube</a>
+      </div>
+    </section>
+
+    <section class="rise d3 stage" style="position: relative; margin: 32px 32px 0; height: 580px; border-top: 1px solid #dcdcd8">
+      <span class="xh" aria-hidden="true" style="top: -8px; left: -8px"></span>
+      <span class="xh" aria-hidden="true" style="top: -8px; right: -8px"></span>
+      <canvas id="bobby" role="img" aria-label="Bobby, Ian&#39;s 3D-printed white and grey robot arm with a camera on its wrist, turning to follow the mouse pointer" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
+      <div class="cap cap-l" style="position: absolute; left: 0; bottom: 18px; font-size: 12px; letter-spacing: 0.08em; color: #6b6b6b">BOBBY · 6 DOF · 7 MOTORS</div>
+      <div class="cap cap-r" style="position: absolute; right: 0; bottom: 18px; font-size: 12px; color: #6b6b6b">Click and he grabs</div>
+    </section>
+
+    <footer style="margin-top: auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 18px 32px; border-top: 1px solid #dcdcd8; font-size: 12px; color: #6b6b6b">
+      <span>Bogotá, Colombia</span>
+      <span>Mechanical Engineering at UNAL</span>
+      <span>16 builds and counting</span>
+    </footer>
+  </div>
+</div>
+<script src="assets/js/three-bundle.js"></script>
+<script src="assets/js/bobby.js"></script>
+</body>
+</html>
